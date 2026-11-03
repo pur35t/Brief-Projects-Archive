@@ -1,4 +1,8 @@
 # Rigoberto Cortez
+
+[Visual website source](index.html) · [Website editing guide](docs/WEB_PORTFOLIO.md)
+
+The visual portfolio contains project photo galleries, CAD views, an image viewer, the existing portfolio PDF, and links to source code and project records. The HTML can be served with GitHub Pages or downloaded with the assets folder.
 ### Electrical Engineering · UC San Diego
 
 About me: After working in agriculture for several summers, I've developed a fond appreciation for equipment and systems that stay dependable under difficult conditions. That perspective carries into my engineering projects, where I push designs to their limits, identify weaknesses, and find ways to make them more resilient. I'm particularly interested in applying this mindset to electrical infrastructure, embedded systems and robotics.
