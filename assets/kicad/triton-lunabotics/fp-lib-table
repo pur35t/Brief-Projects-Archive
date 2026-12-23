@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "wifib_custom")(type "KiCad")(uri "${KIPRJMOD}/wifib_custom.pretty")(options "")(descr "Project footprints"))
+)

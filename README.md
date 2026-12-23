@@ -11,11 +11,18 @@ About me: After working in agriculture for several summers, I've developed a fon
 
 | Project | Technical focus | Current status |
 | --- | --- | --- |
+| [Triton Lunabotics — ESP32 Wi-Fi/CAN PCB](projects/triton-lunabotics.md) | KiCad, four-layer PCB, ESP32, CAN, USB-to-UART | Pre-fabrication design review and source files |
 | [Chess move tracking camera](projects/chess-camera.md) | Computer vision, board state, move inference | Working team project, described from SPIS experience |
 | [Tracked line-following robot](projects/tracked-robot.md) | VEX, sensor integration, RobotC | Physical prototype, control software incomplete in the report |
 | [Environment-adaptive speaker](projects/adaptive-speaker.md) | Enclosure CAD, sensing, audio architecture | Design proposal and partial enclosure CAD |
 | [Minecraft chess set](projects/minecraft-chess.md) | Part modeling, engineering drawings, assembly | CAD models, drawings, and STL exports |
 | [Star container and CAM studies](projects/container-cam.md) | Pocketing, contouring, machining setup | CAD and CAM simulation documentation |
+
+### Triton Lunabotics PCB
+
+[![KiCad 3D render of the Triton PCB](assets/images/triton-pcb-3d.png)](projects/triton-lunabotics.md)
+
+[Design notes and evidence](projects/triton-lunabotics.md) · [KiCad project files](assets/kicad/triton-lunabotics/) · [Schematic](assets/images/triton-schematic.png) · [PCB layout](assets/images/triton-pcb-layout.svg)
 
 ## Project visuals
 
